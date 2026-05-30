@@ -73,7 +73,7 @@ export const projects: Project[] = [
     title: "Neural Notes",
     category: "AI",
     description:
-      "A concept AI study assistant that organizes notes, extracts summaries, and helps students revise technical subjects faster.",
+      "An ongoing AI study assistant project planned to organize notes, extract summaries, and help students revise technical subjects faster.",
     stack: ["Next.js", "TypeScript", "AI Tools"],
     github: "https://github.com/",
     live: "https://vercel.com/"
@@ -82,7 +82,7 @@ export const projects: Project[] = [
     title: "Algo Visual Lab",
     category: "Algorithms",
     description:
-      "Interactive algorithm visualizer placeholder for sorting, graph traversal, and data structure learning experiments.",
+      "An ongoing algorithm visualizer project focused on sorting, graph traversal, and data structure learning experiments.",
     stack: ["React", "Tailwind CSS", "JavaScript"],
     github: "https://github.com/",
     live: "https://vercel.com/"
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     title: "Campus Connect",
     category: "Web",
     description:
-      "A modern student utility platform concept for announcements, resources, events, and collaborative project discovery.",
+      "An ongoing student utility platform project for announcements, resources, events, and collaborative project discovery.",
     stack: ["Next.js", "React", "GitHub"],
     github: "https://github.com/",
     live: "https://vercel.com/"
@@ -134,22 +134,22 @@ export const timeline: TimelineItem[] = [
 export const achievements = [
   {
     title: "Project Milestone",
-    description: "Placeholder for a featured build, hackathon result, or shipped product.",
+    description: "Future plan: complete featured builds, participate in hackathons, and ship useful products.",
     icon: Rocket
   },
   {
     title: "Academic Highlight",
-    description: "Placeholder for academic awards, department recognition, or coursework excellence.",
+    description: "Future plan: earn academic recognition through strong coursework and consistent technical growth.",
     icon: GraduationCap
   },
   {
     title: "Coding Progress",
-    description: "Placeholder for coding platform progress, contests, or problem-solving streaks.",
+    description: "Future plan: build consistent coding platform progress, join contests, and maintain problem-solving streaks.",
     icon: Trophy
   },
   {
     title: "AI Exploration",
-    description: "Placeholder for AI experiments, tools, prototypes, or research-oriented learning.",
+    description: "Future plan: build AI experiments, practical tools, prototypes, and research-inspired projects.",
     icon: Sparkles
   }
 ];

@@ -61,6 +61,7 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="font-display text-2xl font-bold text-white">{project.title}</h3>
+              <p className="mt-2 text-sm font-bold text-cyan-300">Project is ongoing.</p>
               <p className="mt-3 min-h-24 text-sm leading-7 text-slate-300">{project.description}</p>
               <div className="mt-5 flex flex-wrap gap-2">
                 {project.stack.map((tech) => (

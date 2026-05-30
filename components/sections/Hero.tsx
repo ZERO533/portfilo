@@ -41,7 +41,7 @@ export function Hero() {
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <MagneticButton href="#projects">View Projects</MagneticButton>
-            <MagneticButton href="/Arijit_Biodata.pdf" download variant="secondary">
+            <MagneticButton href="/resume" download="Arijit_Biodata.pdf" variant="secondary">
               <Download className="mr-2 h-4 w-4" />
               Download Resume
             </MagneticButton>

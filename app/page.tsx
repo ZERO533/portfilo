@@ -2,7 +2,6 @@ import { Achievements } from "@/components/sections/Achievements";
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
-import { GitHubDashboard } from "@/components/sections/GitHubDashboard";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Journey } from "@/components/sections/Journey";
@@ -22,7 +21,6 @@ export default function Home() {
         <Projects />
         <Journey />
         <Achievements />
-        <GitHubDashboard />
         <Contact />
       </main>
       <Footer />

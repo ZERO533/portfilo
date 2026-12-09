@@ -1,16 +1,9 @@
 import {
   BrainCircuit,
   Code2,
-  Cpu,
-  Database,
   Github,
   Globe2,
-  GraduationCap,
-  Instagram,
-  Linkedin,
   Mail,
-  Rocket,
-  Sparkles,
   Terminal,
   Trophy
 } from "lucide-react";
@@ -49,17 +42,17 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Programming",
     icon: Code2,
-    skills: ["Java", "Python", "C", "JavaScript"]
+    skills: ["Java", "Python", "JavaScript"]
   },
   {
     title: "Frontend",
     icon: Globe2,
-    skills: ["HTML", "CSS", "Tailwind CSS", "React", "Next.js"]
+    skills: ["HTML", "CSS", "Tailwind CSS", "React"]
   },
   {
     title: "Tools",
     icon: Terminal,
-    skills: ["Git", "GitHub", "VS Code", "Linux"]
+    skills: ["Git", "GitHub", "VS Code"]
   },
   {
     title: "Additional",
@@ -70,31 +63,22 @@ export const skillGroups: SkillGroup[] = [
 
 export const projects: Project[] = [
   {
-    title: "Neural Notes",
-    category: "AI",
-    description:
-      "An ongoing AI study assistant project planned to organize notes, extract summaries, and help students revise technical subjects faster.",
-    stack: ["Next.js", "TypeScript", "AI Tools"],
-    github: "https://github.com/",
-    live: "https://vercel.com/"
-  },
-  {
-    title: "Algo Visual Lab",
-    category: "Algorithms",
-    description:
-      "An ongoing algorithm visualizer project focused on sorting, graph traversal, and data structure learning experiments.",
-    stack: ["React", "Tailwind CSS", "JavaScript"],
-    github: "https://github.com/",
-    live: "https://vercel.com/"
-  },
-  {
-    title: "Campus Connect",
+    title: "Future Tech",
     category: "Web",
     description:
-      "An ongoing student utility platform project for announcements, resources, events, and collaborative project discovery.",
-    stack: ["Next.js", "React", "GitHub"],
-    github: "https://github.com/",
-    live: "https://vercel.com/"
+      "A live web project built and deployed by Arijit.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/ZERO533",
+    live: "https://future-tech-henna-pi.vercel.app/"
+  },
+  {
+    title: "Personal Portfolio",
+    category: "Web",
+    description:
+      "A personal portfolio website presenting my skills, projects, and coding progress.",
+    stack: ["React", "Tailwind CSS", "JavaScript"],
+    github: "https://github.com/ZERO533",
+    live: "https://portfilo-three-sigma.vercel.app/"
   }
 ];
 
@@ -133,37 +117,19 @@ export const timeline: TimelineItem[] = [
 
 export const achievements = [
   {
-    title: "Project Milestone",
-    description: "Future plan: complete featured builds, participate in hackathons, and ship useful products.",
-    icon: Rocket
-  },
-  {
-    title: "Academic Highlight",
-    description: "Future plan: earn academic recognition through strong coursework and consistent technical growth.",
-    icon: GraduationCap
-  },
-  {
-    title: "Coding Progress",
-    description: "Future plan: build consistent coding platform progress, join contests, and maintain problem-solving streaks.",
+    title: "LeetCode Problem Solver",
+    description: "Solved more than 280 problems on LeetCode while building data structures and algorithms skills.",
     icon: Trophy
-  },
-  {
-    title: "AI Exploration",
-    description: "Future plan: build AI experiments, practical tools, prototypes, and research-inspired projects.",
-    icon: Sparkles
   }
 ];
 
 export const githubStats = [
-  { label: "Repositories", value: "12+", icon: Github },
-  { label: "Contributions", value: "350+", icon: Cpu },
-  { label: "Stars", value: "25+", icon: Sparkles },
-  { label: "Coding Activity", value: "Active", icon: Database }
+  { label: "LeetCode Problems", value: "280+", icon: Trophy },
+  { label: "GitHub", value: "ZERO533", icon: Github }
 ];
 
 export const socials = [
-  { label: "GitHub", href: "https://github.com/", icon: Github },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", icon: Linkedin },
-  { label: "Instagram", href: "https://www.instagram.com/", icon: Instagram },
-  { label: "Email", href: "mailto:arijit@example.com", icon: Mail }
+  { label: "GitHub", href: "https://github.com/ZERO533", icon: Github },
+  { label: "LeetCode", href: "https://leetcode.com/u/ari533/", icon: Code2 },
+  { label: "Email", href: "mailto:arijitbaksi7908@gmail.com", icon: Mail }
 ];

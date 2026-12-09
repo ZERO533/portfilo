@@ -4,7 +4,7 @@ export function StructuredData() {
     "@type": "Person",
     name: "Arijit Baksi",
     jobTitle: "Software Developer",
-    url: "https://arijit-baksi.vercel.app",
+    url: "https://portfilo-three-sigma.vercel.app/",
     alumniOf: {
       "@type": "CollegeOrUniversity",
       name: "Kalyani Government Engineering College"
@@ -16,7 +16,7 @@ export function StructuredData() {
       "Algorithms",
       "Problem Solving"
     ],
-    sameAs: ["https://github.com/", "https://www.linkedin.com/"]
+    sameAs: ["https://github.com/ZERO533", "https://leetcode.com/u/ari533/"]
   };
 
   return (

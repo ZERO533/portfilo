@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = "https://arijit-baksi.vercel.app";
+const siteUrl = "https://portfilo-three-sigma.vercel.app/";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -10,14 +10,12 @@ export const metadata: Metadata = {
     template: "%s | Arijit Baksi"
   },
   description:
-    "Premium developer portfolio for Arijit Baksi, a B.Tech student at Kalyani Government Engineering College focused on software development, AI, web development, algorithms, and problem solving.",
+    "Developer portfolio for Arijit Baksi, a B.Tech student at Kalyani Government Engineering College focused on software development, web development, algorithms, and problem solving.",
   keywords: [
     "Arijit Baksi",
     "Software Developer",
     "Developer Portfolio",
-    "Next.js Developer",
-    "React Developer",
-    "AI",
+    "React",
     "Kalyani Government Engineering College"
   ],
   authors: [{ name: "Arijit Baksi" }],

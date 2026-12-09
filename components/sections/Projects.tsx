@@ -6,7 +6,7 @@ import { useMemo, useState } from "react";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import { projects, type Project } from "@/data/portfolio";
 
-const filters: Array<Project["category"] | "All"> = ["All", "AI", "Web", "Algorithms"];
+const filters: Array<Project["category"] | "All"> = ["All", "Web"];
 
 export function Projects() {
   const [active, setActive] = useState<(typeof filters)[number]>("All");
@@ -19,8 +19,8 @@ export function Projects() {
     <AnimatedSection
       id="projects"
       eyebrow="Projects"
-      title="Selected project concepts ready for real builds."
-      description="Editable showcase cards with screenshots, descriptions, stack labels, repository links, and live demo links."
+      title="Projects I have built and deployed."
+      description="A selection of live projects, with links to their demos and source profile."
     >
       <div className="mb-8 flex flex-wrap justify-center gap-3">
         {filters.map((filter) => (
@@ -61,7 +61,6 @@ export function Projects() {
             </div>
             <div className="p-6">
               <h3 className="font-display text-2xl font-bold text-white">{project.title}</h3>
-              <p className="mt-2 text-sm font-bold text-cyan-300">Project is ongoing.</p>
               <p className="mt-3 min-h-24 text-sm leading-7 text-slate-300">{project.description}</p>
               <div className="mt-5 flex flex-wrap gap-2">
                 {project.stack.map((tech) => (

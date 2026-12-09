@@ -76,8 +76,7 @@ export function Contact() {
         >
           <h3 className="font-display text-2xl font-bold text-white">Social Links</h3>
           <p className="mt-4 leading-8 text-slate-300">
-            Connect across developer and professional platforms. Replace placeholder URLs
-            with Arijit’s final profiles before launch.
+            Connect through GitHub, LeetCode, or email.
           </p>
           <div className="mt-7 grid gap-3">
             {socials.map((social) => (
